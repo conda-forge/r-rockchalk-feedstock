@@ -4,7 +4,7 @@
 
 package:
   name: r-rockchalk
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: 5c8e071eee7cc6bc22b43fd4ac9681182a3167191d372ee124912b87555d4d16
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
